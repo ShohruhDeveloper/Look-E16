@@ -1,0 +1,15 @@
+users
+    userId
+    userName
+    contact
+
+foods
+    foodId
+    foodName
+    foodImg
+
+orders  
+    userId
+    foodId
+    count
+
