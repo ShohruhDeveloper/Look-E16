@@ -14,6 +14,7 @@ let foods = [
     { foodId: 5, foodName: "cola", foodImg: "./img/cola.jpeg" },
     { foodId: 6, foodName: "fanta", foodImg: "./img/fanta.jpeg" },
     { foodId: 7, foodName: "spinner", foodImg: "./img/spinner.jpeg" },
+
 ]
 
 let orders = [
